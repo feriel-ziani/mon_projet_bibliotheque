@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "titre": "Ce que le jour doit à la nuit",
+    "auteur": "Yasmina Khadra",
+    "annee": 2008,
+    "lu": true,
+    "note": 10,
+    "commentaire": "bon livre "
+  },
+  {
+    "id": 2,
+    "titre": "Dark witch",
+    "auteur": "Nora Roberts ",
+    "annee": 2013,
+    "lu": false,
+    "note": null,
+    "commentaire": ""
+  },
+  {
+    "id": 3,
+    "titre": "Crime et chatiment",
+    "auteur": "Fiodor Dostoïevski",
+    "annee": 1866,
+    "lu": true,
+    "note": 10,
+    "commentaire": "parfait "
+  }
+]
